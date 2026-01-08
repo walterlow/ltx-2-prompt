@@ -1,0 +1,33 @@
+{
+  "name": "ltx2-prompting-agent-sdk",
+  "version": "1.0.0",
+  "description": "Claude Agent SDK tools for crafting expert LTX-2 video generation prompts",
+  "main": "dist/ltx2-prompting.js",
+  "types": "dist/ltx2-prompting.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx ltx2-prompting.ts",
+    "example": "tsx ../examples/basic_usage.ts"
+  },
+  "dependencies": {
+    "zod": "^3.22.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "ltx-2",
+    "video-generation",
+    "ai-prompting",
+    "claude",
+    "agent-sdk",
+    "mcp"
+  ],
+  "license": "MIT"
+}

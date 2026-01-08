@@ -1,0 +1,7 @@
+# LTX-2 Prompting Agent SDK - Python Dependencies
+
+# Claude Agent SDK (required for MCP tool integration)
+claude-agent-sdk>=1.0.0
+
+# Optional: For standalone usage without SDK
+# (no additional dependencies needed)
